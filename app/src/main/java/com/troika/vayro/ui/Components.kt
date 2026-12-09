@@ -34,6 +34,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import androidx.compose.foundation.ExperimentalFoundationApi
 
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun AppIcon(app: AppInfo, size: Dp) {
     val repo = (LocalContext.current.applicationContext as VayroApp).repo
