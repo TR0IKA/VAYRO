@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VAYRO</string>
+    <string name="settings_title">Настройки</string>
+    <string name="section_home">Рабочий стол</string>
+    <string name="section_dock">Dock</string>
+    <string name="section_backup">Резервная копия</string>
+    <string name="section_about">О VAYRO</string>
+    <string name="columns">Столбцы</string>
+    <string name="rows">Строки</string>
+    <string name="pages">Страницы</string>
+    <string name="icon_size">Размер иконок</string>
+    <string name="show_labels">Показывать подписи</string>
+    <string name="dock_slots">Ячейки Dock</string>
+    <string name="export_settings">Экспорт настроек и раскладки</string>
+    <string name="import_settings">Импорт настроек и раскладки</string>
+    <string name="version_label">Версия %1$s</string>
+    <string name="authors_label">Авторы: Troika, Claude Sonnet 5.5</string>
+    <string name="menu_remove">Убрать с рабочего стола</string>
+    <string name="menu_to_dock">Переместить в Dock</string>
+    <string name="menu_to_home">Переместить на рабочий стол</string>
+    <string name="menu_app_info">О приложении</string>
+    <string name="menu_add_home">На рабочий стол</string>
+    <string name="menu_add_dock">В Dock</string>
+    <string name="search_hint">Поиск приложений</string>
+    <string name="msg_home_full">На рабочем столе нет свободного места</string>
+    <string name="msg_dock_full">Dock заполнен</string>
+    <string name="msg_added">Добавлено</string>
+    <string name="msg_not_fit">При таких настройках элементы не поместятся</string>
+    <string name="msg_export_ok">Настройки экспортированы</string>
+    <string name="msg_export_fail">Не удалось экспортировать</string>
+    <string name="msg_import_ok">Настройки импортированы</string>
+    <string name="msg_import_fail">Не удалось импортировать файл</string>
+    <string name="msg_launch_failed">Не удалось открыть приложение</string>
+</resources>

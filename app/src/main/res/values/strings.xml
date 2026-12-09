@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VAYRO</string>
+    <string name="settings_title">Settings</string>
+    <string name="section_home">Home screen</string>
+    <string name="section_dock">Dock</string>
+    <string name="section_backup">Backup &amp; restore</string>
+    <string name="section_about">About VAYRO</string>
+    <string name="columns">Columns</string>
+    <string name="rows">Rows</string>
+    <string name="pages">Pages</string>
+    <string name="icon_size">Icon size</string>
+    <string name="show_labels">Show labels</string>
+    <string name="dock_slots">Dock slots</string>
+    <string name="export_settings">Export settings and layout</string>
+    <string name="import_settings">Import settings and layout</string>
+    <string name="version_label">Version %1$s</string>
+    <string name="authors_label">Authors: Troika, Claude Sonnet 5.5</string>
+    <string name="menu_remove">Remove from home</string>
+    <string name="menu_to_dock">Move to dock</string>
+    <string name="menu_to_home">Move to home screen</string>
+    <string name="menu_app_info">App info</string>
+    <string name="menu_add_home">Add to home screen</string>
+    <string name="menu_add_dock">Add to dock</string>
+    <string name="search_hint">Search apps</string>
+    <string name="msg_home_full">No free space on the home screen</string>
+    <string name="msg_dock_full">The dock is full</string>
+    <string name="msg_added">Added</string>
+    <string name="msg_not_fit">Items would not fit with these settings</string>
+    <string name="msg_export_ok">Settings exported</string>
+    <string name="msg_export_fail">Export failed</string>
+    <string name="msg_import_ok">Settings imported</string>
+    <string name="msg_import_fail">Could not import this file</string>
+    <string name="msg_launch_failed">Could not open the app</string>
+</resources>
