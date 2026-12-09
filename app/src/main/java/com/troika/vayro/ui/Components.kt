@@ -32,6 +32,7 @@ import com.troika.vayro.VayroApp
 import com.troika.vayro.data.AppInfo
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import androidx.compose.foundation.ExperimentalFoundationApi
 
 @Composable
 fun AppIcon(app: AppInfo, size: Dp) {
